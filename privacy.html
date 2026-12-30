@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Flamingle</title>
+  <meta name="description" content="How Flamingle handles your information, in plain English.">
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --coral: #f77a70;
+      --coral-dark: #e8635a;
+      --coral-light: #fde4e2;
+      --charcoal: #2C2C2C;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: 'Nunito', Arial, sans-serif;
+      color: var(--charcoal);
+      background: var(--white);
+    }
+
+    /* ─── NAV ─── */
+    .nav {
+      position: relative;
+      background: var(--white);
+      border-bottom: 2px solid var(--coral-light);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .nav-logo-img {
+      height: 40px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--coral); }
+
+    .nav-links a.nav-cta {
+      background: var(--coral);
+      color: #fff;
+      padding: 7px 16px;
+      border-radius: 20px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .nav-links a.nav-cta:hover { background: #d45f49; color: #fff; }
+    .nav-links a.nav-cta-dark { background: var(--charcoal); }
+    .nav-links a.nav-cta-dark:hover { background: #1a1a1a; color: #fff; }
+    .nav-mobile a.nav-cta { color: var(--coral); font-weight: 800; }
+    .nav-mobile a.nav-cta-dark { color: var(--charcoal); }
+
+    .nav-social {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .nav-social a {
+      display: flex;
+      align-items: center;
+      color: var(--charcoal);
+      transition: color 0.2s;
+    }
+
+    .nav-social a:hover { color: var(--coral); }
+
+    .nav-social svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      background: var(--coral);
+      padding: 72px 24px 64px;
+      text-align: center;
+    }
+
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-family: 'Abril Fatface', Georgia, serif;
+      font-size: clamp(36px, 7vw, 64px);
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: clamp(15px, 2vw, 18px);
+      color: rgba(255,255,255,0.88);
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    /* ─── FORM SECTION ─── */
+    .form-section {
+      max-width: 620px;
+      margin: 0 auto;
+      padding: 80px 24px 100px;
+    }
+
+    .form-group {
+      margin-bottom: 28px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      margin-bottom: 8px;
+    }
+
+    label .optional {
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0;
+      text-transform: none;
+      color: #999;
+      margin-left: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 14px 16px;
+      font-family: 'Nunito', Arial, sans-serif;
+      font-size: 16px;
+      color: var(--charcoal);
+      background: var(--white);
+      border: 2px solid var(--coral-light);
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.2s;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--coral);
+    }
+
+    select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23f77a70' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 16px center;
+      padding-right: 40px;
+      cursor: pointer;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 160px;
+      line-height: 1.6;
+    }
+
+    .btn-submit {
+      display: inline-block;
+      padding: 16px 40px;
+      background: var(--coral);
+      color: var(--white);
+      font-family: 'Nunito', Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+      letter-spacing: 1px;
+    }
+
+    .btn-submit:hover { background: var(--coral-dark); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--charcoal);
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 12px;
+      color: rgba(255,255,255,0.3);
+    }
+
+    footer a {
+      color: rgba(255,255,255,0.3);
+      text-decoration: none;
+    }
+    /* --- HAMBURGER --- */
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .nav-hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--charcoal);
+      border-radius: 2px;
+      transition: all 0.25s;
+    }
+
+    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
+    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .nav-mobile {
+      display: none;
+      flex-direction: column;
+      background: var(--white);
+      border-bottom: 2px solid var(--coral-light);
+      padding: 16px 24px 24px;
+      gap: 0;
+    }
+
+    .nav-mobile.open { display: flex; }
+
+    .nav-mobile a {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      text-decoration: none;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--coral-light);
+      transition: color 0.2s;
+    }
+
+    .nav-mobile a:last-child { border-bottom: none; }
+    .nav-mobile a:hover { color: var(--coral); }
+
+    .nav-mobile-social {
+      display: flex;
+      gap: 20px;
+      padding-top: 20px;
+    }
+
+    .nav-mobile-social a {
+      border-bottom: none;
+      padding: 0;
+      color: var(--charcoal);
+    }
+
+    .nav-mobile-social svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-social { display: none; }
+      .nav-hamburger { display: flex; }
+    }
+
+    /* ─── PRIVACY PAGE ─── */
+    .policy-hero { text-align: center; padding: 56px 24px 24px; }
+    .policy-hero h1 { font-family: 'Abril Fatface', Georgia, serif; font-size: clamp(34px, 6vw, 52px); line-height: 1.15; margin-bottom: 12px; }
+    .policy-hero p { color: #6b6b6b; font-size: 15px; }
+    .policy { max-width: 720px; margin: 0 auto; padding: 24px 24px 72px; font-size: 16px; line-height: 1.75; }
+    .policy h2 { font-family: 'Abril Fatface', Georgia, serif; font-size: 26px; margin: 40px 0 12px; line-height: 1.2; }
+    .policy p { margin-bottom: 14px; }
+    .policy ul { margin: 0 0 14px 22px; }
+    .policy li { margin-bottom: 8px; }
+    .policy a { color: var(--coral-dark); font-weight: 700; }
+    .policy .short { background: var(--white); border: 1px solid #e6e6e6; border-left: 4px solid var(--coral); border-radius: 10px; padding: 18px 22px; }
+    footer { text-align: center; padding: 28px 24px; font-size: 13px; color: #6b6b6b; border-top: 1px solid #eee; }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html"><img src="flamingo_logo_transparent.png" alt="Flamingle" class="nav-logo-img"></a>
+    <div class="nav-links">
+      <a href="https://app.flamingleofficial.com/get-bracelet" class="nav-cta">Get the Bracelet</a>
+      <a href="https://app.flamingleofficial.com" class="nav-cta nav-cta-dark">Find the Flock</a>
+      <a href="field-guide.html">Field Guide</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-social">
+      <a href="https://www.instagram.com/flamingleofficial" target="_blank" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@flamingleofficial" target="_blank" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+      </a>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+    <div class="nav-mobile" id="nav-mobile">
+    <a href="field-guide.html">Field Guide</a>
+    <a href="team.html">Team</a>
+    <a href="https://app.flamingleofficial.com/get-bracelet" class="nav-cta">Get the Bracelet</a>
+    <a href="https://app.flamingleofficial.com" class="nav-cta nav-cta-dark">Find the Flock</a>
+    <a href="contact.html">Contact</a>
+    <div class="nav-mobile-social">
+      <a href="https://www.instagram.com/flamingleofficial" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+      <a href="https://www.tiktok.com/@flamingleofficial" target="_blank" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+    </div>
+  </div>
+
+  <header class="policy-hero">
+    <h1>Privacy Policy</h1>
+    <p>Flamingle, LLC · Effective December 30, 2026</p>
+  </header>
+
+  <main class="policy">
+
+    <div class="short">
+      <p><strong>The short version.</strong> We collect only what we need to run Flamingle: to ship your bracelets, show you places and Flock Calls, and keep in touch if you ask us to. We don't sell your personal information, and we don't use advertising trackers. If you want something deleted, email us and we'll take care of it.</p>
+    </div>
+
+    <h2>Who we are</h2>
+    <p>Flamingle, LLC ("Flamingle," "we," "us") is based in Denver, Colorado. This policy covers our website (flamingleofficial.com), our app (app.flamingleofficial.com and our iPhone and Android apps), and our bracelet store.</p>
+
+    <h2>What we collect, and why</h2>
+
+    <p><strong>When you buy a bracelet box.</strong> Your name, email, shipping address, and what you ordered. We use it to take payment, calculate sales tax, ship your order, and send your receipt and shipping updates. Your card details go straight to our payment processor, Stripe. We never see or store your full card number.</p>
+
+    <p><strong>When you tap "I'm Going" or "Here."</strong> You don't need an account. We save an anonymous ID for your device or browser, whether you chose man, woman or other, and your age range if you give it. We use this to show combined counts of how many people are heading to a spot or Flock Call. These check-ins last about 12 hours. If you choose to add your email, we use it to send you a reminder. We may also keep your choices on your device so you don't have to enter them again.</p>
+
+    <p><strong>If you create an account</strong> (for example, as a venue owner or partner). Your email and password, or your Google account details if you sign in with Google. You may also add your name, phone number, and information about your venue or events.</p>
+
+    <p><strong>When you ask to be notified.</strong> Your email address, so we can let you know when we add Flock Spots near you and share Flamingle news. You can ask us to remove you at any time.</p>
+
+    <p><strong>When you contact us.</strong> The name, email and message you send through our contact form (handled by Formspree) or by email.</p>
+
+    <p><strong>Your location.</strong> If you allow it, the app uses your device's location to show spots and Flock Calls near you and how far away they are. We use it on your device for that purpose and do not save your location history.</p>
+
+    <h2>Who we share it with</h2>
+    <p>We use trusted services to run Flamingle. They handle your information only to do their job for us:</p>
+    <ul>
+      <li><strong>Stripe</strong>: payments and sales tax</li>
+      <li><strong>Shippo and the U.S. Postal Service</strong>: shipping labels and delivery</li>
+      <li><strong>Supabase</strong>: our database and sign-in</li>
+      <li><strong>Resend</strong>: sending our emails</li>
+      <li><strong>Google</strong>: maps, venue information, and Google sign-in if you choose it</li>
+      <li><strong>Formspree</strong>: our contact form</li>
+      <li>Our website and app hosting providers</li>
+    </ul>
+    <p>We may also share information if the law requires it, or to protect the safety of our community. <strong>We do not sell your personal information.</strong></p>
+
+    <h2>Cookies and tracking</h2>
+    <p>We don't use advertising trackers on our website or in our app. We use only what's needed to keep you signed in and remember your choices. Our social accounts on Instagram, TikTok and others are run by those companies, who collect their own data under their own policies.</p>
+
+    <h2>How long we keep it</h2>
+    <p>We keep order records for as long as we need them for taxes, accounting and customer service. We keep other information until you ask us to delete it, or until we no longer need it.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>Delete or correct your information.</strong> Email us and we'll do it. When you delete an account, we remove the personal information tied to it, except what we must keep by law, such as order records.</li>
+      <li><strong>Stop emails.</strong> Use the unsubscribe link where an email has one, or reply to any email from us or write to us, and we'll remove you.</li>
+      <li><strong>Turn off location</strong> in your phone's settings. The app still works, but it can't show what's near you.</li>
+    </ul>
+    <p>Depending on where you live (for example Colorado or California), you may have additional rights, such as asking what we hold about you, or asking us to correct or delete it. Email us and we'll honor those requests.</p>
+
+    <h2>Who Flamingle is for</h2>
+    <p>Flamingle is for adults. We don't knowingly collect information from anyone under 18. If you believe a child has given us information, email us and we'll delete it.</p>
+
+    <h2>Keeping your information safe</h2>
+    <p>We take reasonable steps to protect your information, and we limit who can see it. No service can promise perfect security, so please use a strong, unique password.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we change how we handle your information, for example by adding analytics, we'll update this page and the date at the top.</p>
+
+    <h2>Contact us</h2>
+    <p>Questions, or want something deleted? Email <a href="mailto:joel@flamingleofficial.com">joel@flamingleofficial.com</a>.</p>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Flamingle, LLC · Denver, CO &nbsp;·&nbsp; <a href="index.html">flamingleofficial.com</a></p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const mobileMenu = document.getElementById("nav-mobile");
+    hamburger.addEventListener("click", function() {
+      hamburger.classList.toggle("open");
+      mobileMenu.classList.toggle("open");
+    });
+  </script>
+</body>
+</html>
